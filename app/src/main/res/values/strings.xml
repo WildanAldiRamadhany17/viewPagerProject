@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">viewPagerProject</string>
+    <string name="spain"> Spain</string>
+    <string name="new_york"> New York</string>
+    <string name="tokyo"> Tokyo </string>
+    <string name="switzerland"> switzerland </string>
+    <string name="Singaphore"> Singaphore</string>
+    <string name="paris"> Paris</string>
+
+    <string name="Bromo"> Bromo </string>
+    <string name="Parangtritis"> Pantai Parangtritis </string>
+    <string name="Coban_rondo"> Coban Rondo </string>
+    <string name="Candi_badut"> Candi Badut </string>
+    <string name="Sumber_maron"> Sumber Maron </string>
+</resources>

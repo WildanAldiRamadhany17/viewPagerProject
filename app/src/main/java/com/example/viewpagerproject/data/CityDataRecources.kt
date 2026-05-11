@@ -20,7 +20,12 @@ class CityDataResources {
             City(id = 8, nameResourcesId = R.string.Parangtritis, imageResourcesId = R.drawable.parangtritis),
             City(id = 9, nameResourcesId = R.string.Coban_rondo, imageResourcesId = R.drawable.cobanrondo),
             City(id = 10, nameResourcesId = R.string.Candi_badut, imageResourcesId = R.drawable.candibadut),
-            City(id = 11, nameResourcesId = R.string.Sumber_maron, imageResourcesId = R.drawable.sumbermaron)
+            City(id = 11, nameResourcesId = R.string.Sumber_maron, imageResourcesId = R.drawable.sumbermaron),
+            City(id = 12, nameResourcesId = R.string.jodipan, imageResourcesId = R.drawable.jodipan),
+            City(id = 13, nameResourcesId = R.string.cangar, imageResourcesId = R.drawable.cangar),
+            City(id = 14, nameResourcesId = R.string.paradise, imageResourcesId = R.drawable.paradise),
+            City(id = 15, nameResourcesId = R.string.teh, imageResourcesId = R.drawable.teh),
+            City(id = 16, nameResourcesId = R.string.arjuna, imageResourcesId = R.drawable.arjuna)
         )
     }
 }
